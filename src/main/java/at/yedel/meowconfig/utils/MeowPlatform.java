@@ -57,7 +57,7 @@ public class MeowPlatform {
         //?} else {
         SoundEvent event = BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse(sound));
         if (event == null) return;
-        SimpleSoundInstance soundInstance = SimpleSoundInstance.forUI(event, pitch, volume);
+        SimpleSoundInstance soundInstance = SimpleSoundInstance.forUI(/*? if >=26.4 {*/BuiltInRegistries.SOUND_EVENT.get(event.location()).get()/*?} else {*//*event*//*?}*/, pitch, volume);
         //?}
         if (soundInstance == null) return;
         Minecraft.getInstance().getSoundManager().play(soundInstance);
