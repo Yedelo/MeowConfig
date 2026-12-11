@@ -63,7 +63,7 @@ repositories {
 
 plugins {
 	id("dev.kikugie.loom-back-compat") version "0.4.2"
-	id("net.fabricmc.fabric-loom-remap") version "1.17.4" apply false
+	id("net.fabricmc.fabric-loom-remap") version "1.19-SNAPSHOT" apply false
 	id("ploceus") version "1.17.4" apply false
 	id("dev.deftu.gradle.tools.bloom") version "2.73.0"
 	id("me.modmuss50.mod-publish-plugin") version "2.1.1"

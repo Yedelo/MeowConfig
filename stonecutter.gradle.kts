@@ -11,7 +11,7 @@ val modId: String by project
 val modIcon: String by project
 val modrinthLogoLink: String by project
 
-stonecutter active "26.1-fabric"
+stonecutter active "26.4-fabric"
 
 stonecutter parameters {
     val shared = mutableMapOf<String, Any?>()
