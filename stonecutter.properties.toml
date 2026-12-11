@@ -1,8 +1,6 @@
 versions.fabricloader = "0.19.3"
 versions.oneconfig = "1.11.2"
 
-versions.oneconfig = "1.11.2"
-
 ["26.4-fabric"]
 versioning = "single"
 versions.fabricapi = "0.169.3+26.4"

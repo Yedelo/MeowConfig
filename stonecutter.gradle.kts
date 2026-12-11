@@ -1,5 +1,6 @@
 import kotlin.reflect.KProperty
 import kotlin.text.replace
+import me.modmuss50.mpp.ReleaseType
 
 plugins {
     id("dev.kikugie.stonecutter")
@@ -10,6 +11,8 @@ val modName: String by project
 val modId: String by project
 val modIcon: String by project
 val modrinthLogoLink: String by project
+val versionType: String by project
+val githubBranch: String by project
 
 stonecutter active "26.4-fabric"
 
@@ -52,4 +55,17 @@ stonecutter parameters {
     val modrinthReadme by Declare(rootProject.file("README.md").readText()
         .replace("src/main/resources/$modIcon", modrinthLogoLink)
     )
+}
+
+
+publishMods {
+    github {
+        accessToken.set(providers.environmentVariable("GITHUB_TOKEN"))
+        repository.set("Yedelo/${project.property("mod.name")}")
+        commitish.set(githubBranch)
+        tagName.set(version)
+        allowEmptyFiles.set(true)
+        changelog.set(rootProject.file("CHANGELOG.md").readText())
+        type.set(ReleaseType.of(versionType))
+    }
 }
