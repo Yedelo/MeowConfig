@@ -2,7 +2,8 @@ versions.fabricloader = "0.19.3"
 versions.oneconfig = "1.11.2"
 
 ["26.4-fabric"]
-versioning = "single"
+versioning = "range"
+mc.max = "26.4.1"
 versions.fabricapi = "0.169.3+26.4"
 versions.modmenu = "22.0.0"
 
